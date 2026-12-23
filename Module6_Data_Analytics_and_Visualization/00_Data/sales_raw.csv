@@ -1,0 +1,333 @@
+order_id,order_date,customer_name,city,category,product_name,quantity,unit_price,discount,payment_mode,status
+O10001,2025-01-01,Deepa Rao,Delhi,Office Supplies,Stapler,4.0,249,0.15,UPI,Delivered
+O10003,2025-01-02,Swathi Rao,Pune,Office Supplies,Notebook Pack (5),4.0,299,0.0,Card,Delivered
+O10008,2025-01-02,Meena Rao,Kolkata,Office Supplies,Whiteboard,2.0,1499,0.0,Card,Delivered
+O10013,2025-01-03,Divya Gupta,Bengaluru,Office Supplies,Stapler,3.0,249,0.0,Card,Delivered
+O10027,2025-01-05,Keerthi Patel,Madurai,Furniture,Study Table,1.0,8999,,UPI,Delivered
+O10035,2025-01-07,Sara Iyer,Mumbai,Office Supplies,Stapler,500,249,0.1,UPI,Delivered
+O10044,2025-01-10,Asha Menon,Pune,Furniture,Bookshelf,2.0,4599,0.0,UPI,Delivered
+O10047,2025-01-10,Asha Pillai,Madurai,Electronics,Power Bank 10000mAh,2.0,1299,0.1,UPI,Delivered
+O10052,2025-01-11,Nila Patel,Delhi,Office Supplies,Stapler,4.0,249,,Net Banking,Delivered
+O10055,2025-01-11,Priya Kumar,MUMBAI,Office Supplies,Whiteboard,9.0,"₹1,499",0.05,Card,Delivered
+O10061,13/01/2025,Pooja Gupta,Pune,Clothing,Running Shoes,,2999,0.15,UPI,Delivered
+O10095,2025-01-18,Vijay Singh,Coimbatore,Clothing,Cotton T-Shirt,1.0,₹599,0.0,Card,Delivered
+O10100,2025-01-19,Karthik Pillai,Delhi,Office Supplies,Notebook Pack (5),12.0,299,0.0,UPI,Delivered
+O10111,2025-01-21,Priya Sharma,Mumbai,Office Supplies,Printer Paper A4,6.0,399,0.1,Card,Delivered
+O10118,2025-01-22,Nila Sharma, Mumbai ,Clothing,Backpack,4.0,1599,0.0,Net Banking,Delivered
+O10122,2025-01-22,Priya Patel,Pune,Office Supplies,Gel Pens (10),1.0,199,0.0,UPI,Delivered
+O10130,2025-01-24,Vijay Sharma,Bengaluru,Clothing,Formal Shirt,2.0,1299,0.0,UPI,Delivered
+O10142,2025-01-27,Deepa Das, Chennai ,Office Supplies,Whiteboard,3.0,1499,0.0,Cash on Delivery,Delivered
+O10143,2025-01-27,Arun Iyer,Bengaluru,Office Supplies,Notebook Pack (5),3.0,299,0.1,UPI,Delivered
+O10148,2025-01-28,Kavin Reddy,Jaipur,Electronics,Bluetooth Headphones,1.0,2499,0.0,,Delivered
+O10152,2025-01-28,Karthik Sharma,Bengaluru,Clothing,Cotton T-Shirt,2.0,599,0.1,Cash on Delivery,Delivered
+O10180,2025-02-03,Suresh Patel,Hyderabad,Electronics,Bluetooth Headphones,2.0,"₹2,499",,UPI,Delivered
+O10187,04-Feb-2025,Ganesh Pillai,Chennai,Electronics,Power Bank 10000mAh,1.0,1299,0.0,UPI,Returned
+O10191,2025-02-05,Sara Singh, Jaipur ,Office Supplies,Gel Pens (10),6.0,199,0.05,Net Banking,Delivered
+O10195,2025-02-05,Kavin Reddy,Jaipur,Office Supplies,Printer Paper A4,6.0,399,0.0,Card,Delivered
+O10197,2025-02-06,Ganesh Pillai,Chennai,Electronics,Smart Watch,2.0,4999,0.1,Card,Delivered
+O10201,2025-02-07,Ajay Kumar,Chennai,Office Supplies,Stapler,1.0,249,0.15,Cash on Delivery,Delivered
+O10205,08/02/2025,Meena Iyer,,Electronics,Smart Watch,1.0,4999,0.0,Card,Delivered
+O10207,2025-02-08,Ganesh Rao,Delhi,Electronics,Smart Watch,5.0,4999,0.0,Card,Delivered
+O10215,2025-02-09,Nila Sharma,Chennai,Electronics,Wireless Mouse,1.0,799,0.15,UPI,Cancelled
+O10218,10-Feb-2025,Karthik Das,Delhi,Office Supplies,Gel Pens (10),2.0,199,0.0,Card,Returned
+O10233,14/02/2025,Vijay Reddy,Chennai,Clothing,Formal Shirt,1.0,1299,0.05,Cash on Delivery,Delivered
+O10238,2025-02-15,Suresh Rao,Kolkata,Clothing,Cotton T-Shirt,5.0,599,0.0,Card,Cancelled
+O10241,2025-02-15,Nila Sharma,Chennai,Clothing,Cotton T-Shirt,1.0,599,0.0,UPI,Delivered
+O10242,2025-02-15,Anjali Kumar,BENGALURU,Clothing,Running Shoes,2.0,2999,0.0,Net Banking,Delivered
+O10263,20-Feb-2025,Deepa Rao,Delhi,Electronics,USB-C Hub,1.0,1899,0.0,Card,Delivered
+O10271,2025-02-21,Deepa Rao,Delhi,Clothing,Denim Jeans,1.0,1499,0.15,UPI,Delivered
+O10279,2025-02-23,Sara Singh,Chennai,Electronics,Smart Watch,2.0,4999,0.05,UPI,Delivered
+O10319,2025-03-02,Keerthi Sharma,Mumbai,Electronics,USB-C Hub,5.0,1899,0.0,UPI,Delivered
+O10326,2025-03-04,Swathi Sharma,Chennai,Clothing,Backpack,4.0,1599,0.0,Card,Delivered
+O10329,2025-03-04,Arun Reddy,Delhi,Furniture,Study Table,1.0,"₹8,999",,UPI,Delivered
+O10340,2025-03-06,Anjali Rao,Chennai,Clothing,Hoodie,3.0,1799,0.0,Cash on Delivery,Delivered
+O10341,2025-03-07,Divya Singh,Bengaluru,Electronics,Bluetooth Headphones,3.0,"₹2,499",0.15,Card,Delivered
+O10342,2025-03-07,Karthik Das,Delhi,Clothing,Cotton T-Shirt,2.0,599,0.1,Net Banking,Returned
+O10357,2025-03-09,Kavin Menon,Mumbai,Electronics,Wireless Mouse,5.0,₹799,0.0,UPI,Delivered
+O10359,2025-03-09,Rahul Nair,Bengaluru,Electronics,USB-C Hub,1.0,1899,0.0,Cash on Delivery,Delivered
+O10363,2025-03-10,Asha Pillai,Madurai,Office Supplies,Notebook Pack (5),2.0,299,0.1,Card,Returned
+O10373,2025-03-11,Pooja Rao,Hyderabad,Clothing,Denim Jeans,1.0,1499,0.0,Net Banking,Delivered
+O10375,2025-03-12,Harini Iyer,Pune,Office Supplies,Printer Paper A4,1.0,399,0.05,Net Banking,Delivered
+O10376,2025-03-12,,Pune,Electronics,Smart Watch,1.0,4999,0.0,UPI,Delivered
+O10384,2025-03-14,Asha Nair,Delhi,furniture,Bookshelf,5.0,4599,0.0,UPI,Delivered
+O10387,2025-03-15,Manoj Singh,,Electronics,USB-C Hub,1.0,1899,0.15,UPI,Delivered
+O10396,2025-03-16,Asha Pillai,Madurai,Electronics,Wireless Mouse,1.0,799,0.15,Cash on Delivery,Delivered
+O10399,2025-03-17,Vijay Singh,Chennai,Clothing,Cotton T-Shirt,2.0,599,0.15,UPI,Delivered
+O10401,2025-03-17,Rahul Iyer,mumbai,Clothing,Hoodie,5.0,1799,0.0,Cash on Delivery,Returned
+O10408,2025-03-18,Sara Singh,Chennai,Clothing,Formal Shirt,1.0,1299,0.05,Card,Delivered
+O10417,2025-03-20,Keerthi Sharma,Mumbai,Clothing,Cotton T-Shirt,5.0,599,0.0,Card,Delivered
+O10417,2025-03-20,Keerthi Sharma,Mumbai,Clothing,Cotton T-Shirt,5.0,599,0.0,Card,Delivered
+O10420,2025-03-21,, Delhi ,Clothing,Cotton T-Shirt,2.0,599,0.15,UPI,Delivered
+O10424,2025-03-21,Ajay Sharma,Pune,Office Supplies,Printer Paper A4,3.0,399,0.0,UPI,Delivered
+O10427,2025-03-22,Meena Menon,Bengaluru,Electronics,Smart Watch,4.0,4999,0.0,UPI,Delivered
+O10428,2025-03-22,Divya Menon,Bengaluru,Clothing,Running Shoes,1.0,2999,0.0,Card,Delivered
+O10442,2025-03-24,Keerthi Sharma,Delhi,Furniture,Study Table,5.0,8999,0.15,Card,Delivered
+O10451,2025-03-25,Nila Sharma,Chennai,clothing,Running Shoes,4.0,2999,0.0,UPI,Returned
+O10457,2025-03-27,Karthik Das,Bhubaneswar,Furniture,Desk Lamp,,1199,0.0,UPI,Delivered
+O10464,2025-03-28,Swathi Reddy,Mumbai,office supplies,Notebook Pack (5),3.0,299,0.15,Cash on Delivery,Delivered
+O10465,2025-03-28,Anjali Kumar,Bengaluru,electronics,Smart Watch,1.0,4999,0.1,UPI,Delivered
+O10466,29-Mar-2025,Keerthi Nair,hyderabad,Clothing,Formal Shirt,2.0,1299,0.0,,Returned
+O10468,2025-03-29,Divya Patel,Bengaluru,Electronics,Power Bank 10000mAh,1.0,1299,0.05,UPI,Delivered
+O10475,30/03/2025,Asha Menon,Pune,Office Supplies,Gel Pens (10),3.0,199,0.0,UPI,Delivered
+O10485,2025-04-01,Karthik Pillai,Delhi,Clothing,Denim Jeans,3.0,"₹1,499",0.0,Card,Delivered
+O10489,2025-04-01,Ajay Nair,Chennai,Office Supplies,Gel Pens (10),1.0,199,,UPI,Delivered
+O10514,2025-04-06,Keerthi Sharma,Delhi,Office Supplies,Printer Paper A4,,399,0.05,UPI,Delivered
+O10524,2025-04-07,Ravi Sharma,Kolkata,Clothing,Formal Shirt,1.0,1299,0.0,Cash on Delivery,Delivered
+O10540,2025-04-09,Nila Iyer,Chandigarh,Office Supplies,Notebook Pack (5),8.0,299,0.15,Net Banking,Delivered
+O10547,2025-04-10,Nila Iyer,Chandigarh,Electronics,USB-C Hub,5.0,1899,0.0,Cash on Delivery,Delivered
+O10548,2025-04-10,Anjali Sharma,Hyderabad,Clothing,Formal Shirt,1.0,1299,0.1,,Delivered
+O10550,2025-04-10,Kavin Singh,Bengaluru,Electronics,Bluetooth Headphones,1.0,"₹2,499",0.0,,Delivered
+O10562,2025-04-13,,Bengaluru,Office Supplies,Gel Pens (10),3.0,199,0.0,UPI,Delivered
+O10563,2025-04-13,Ganesh Sharma,Mumbai,Furniture,Study Table,3.0,8999,0.0,Card,Delivered
+O10588,2025-04-16,Meena Iyer,Coimbatore,Clothing,Hoodie,1.0,1799,0.0,Card,Delivered
+O10597,2025-04-18,Asha Menon,ahmedabad,Clothing,Running Shoes,4.0,2999,0.1,UPI,Cancelled
+O10604,2025-04-19,Keerthi Singh,Delhi,Furniture,Office Chair,1.0,6499,0.0,Card,Delivered
+O10611,2025-04-20,Karthik Das,BHUBANESWAR,Office Supplies,Notebook Pack (5),9.0,299,0.15,UPI,Delivered
+O10620,2025-04-22,Rahul Singh,Pune,Office Supplies,Notebook Pack (5),2.0,299,0.0,UPI,Cancelled
+O10638,2025-04-24,Rahul Kumar,Mumbai,Office Supplies,Stapler,3.0,249,0.1,Net Banking,Delivered
+O10639,2025-04-24,Kavin Reddy,Jaipur,Furniture,Office Chair,1.0,6499,0.0,Card,Delivered
+O10640,2025-04-24,Vijay Reddy,Chennai,Office Supplies,Gel Pens (10),2.0,199,0.1,Card,Delivered
+O10641,2025-04-25,Ajay Kumar,Chennai,Electronics,USB-C Hub,4.0,1899,0.15,Card,Delivered
+O10652,2025-04-26,Kavin Nair,Pune,Clothing,Formal Shirt,5.0,1299,0.05,,Returned
+O10659,2025-04-28,Divya Singh,Bengaluru,Electronics,USB-C Hub,1.0,1899,0.0,UPI,Returned
+O10670,2025-04-30,Ganesh Patel,Mumbai,Electronics,Bluetooth Headphones,5.0,2499,0.0,Cash on Delivery,Delivered
+O10692,2025-05-04,Meena Iyer,Kolkata,Office Supplies,Printer Paper A4,3.0,399,0.15,UPI,Delivered
+O10705,2025-05-06,Nila Singh,BENGALURU,Electronics,Wireless Mouse,4.0,799,0.1,Cash on Delivery,Delivered
+O10708,2025-05-06,Divya Kumar,Mumbai,Office Supplies,Whiteboard,2.0,1499,0.0,UPI,Delivered
+O10717,2025-05-08,Swathi Rao,Hyderabad,electronics,Power Bank 10000mAh,1.0,1299,0.0,UPI,Delivered
+O10719,2025-05-09,Pooja Rao,Hyderabad,office supplies,Stapler,15.0,249,0.05,Net Banking,Returned
+O10740,2025-05-12,Ajay Menon,Madurai,furniture,Study Table,3.0,8999,0.05,Card,Returned
+O10741,2025-05-13,Kavin Menon,Mumbai,Electronics,Wireless Mouse,4.0,799,0.0,UPI,Delivered
+O10745,2025-05-13,Ajay Sharma,Pune,Office Supplies,Whiteboard,3.0,1499,0.1,UPI,Delivered
+O10747,2025-05-14,Vijay Nair,Delhi,Electronics,USB-C Hub,1.0,1899,0.0,UPI,Cancelled
+O10758,2025-05-16,Suresh Menon,Jaipur,Clothing,Denim Jeans,3.0,1499,0.1,Net Banking,Delivered
+O10766,2025-05-18,Kavin Reddy,Jaipur,Electronics,Power Bank 10000mAh,1.0,1299,0.0,UPI,Delivered
+O10790,2025-05-21,Arun Iyer,Bengaluru,Furniture,Office Chair,2.0,"₹6,499",0.0,UPI,Delivered
+O10807,2025-05-24,Swathi Pillai,Bengaluru,Furniture,Study Table,3.0,8999,0.15,,Delivered
+O10808,2025-05-24,Kavin Pillai,Chennai,clothing,Cotton T-Shirt,,599,0.0,UPI,Delivered
+O10842,2025-05-30,Priya Rao,Delhi,Clothing,Cotton T-Shirt,1.0,599,0.1,UPI,Delivered
+O10846,2025-05-30,Ajay Rao,Ahmedabad,Office Supplies,Gel Pens (10),3.0,199,0.05,Card,Delivered
+O10857,2025-06-02,Ajay Sharma,Pune,Clothing,Backpack,1.0,1599,0.0,UPI,Delivered
+O10865,2025-06-03,Harini Kumar,Bengaluru,Office Supplies,Notebook Pack (5),4.0,299,0.0,Cash on Delivery,Cancelled
+O10869,2025-06-04,Rahul Iyer,Mumbai,Office Supplies,Printer Paper A4,1.0,399,0.0,Card,Delivered
+O10877,05/06/2025,Sara Patel,Chennai,Office Supplies,Gel Pens (10),6.0,199,0.05,Card,Delivered
+O10890,07/06/2025,Pooja Gupta,Pune,Furniture,Study Table,1.0,8999,0.0,UPI,Delivered
+O10891,2025-06-07,Deepa Das,Chennai,Office Supplies,Printer Paper A4,2.0,399,0.0,Cash on Delivery,Delivered
+O10893,2025-06-08,Asha Nair,Delhi,Clothing,Formal Shirt,1.0,1299,0.0,UPI,Delivered
+O10900,2025-06-09,Manoj Singh,Hyderabad,Clothing,Formal Shirt,1.0,1299,,Net Banking,Delivered
+O10900,2025-06-09,Manoj Singh,Hyderabad,Clothing,Formal Shirt,1.0,1299,,Net Banking,Delivered
+O10906,2025-06-09,Vijay Singh,Coimbatore,Furniture,Study Table,4.0,8999,0.0,UPI,Delivered
+O10928,2025-06-15,Ajay Patel,Bengaluru,Electronics,Bluetooth Headphones,1.0,2499,0.05,UPI,Delivered
+O10929,2025-06-15,Asha Menon,Ahmedabad,Electronics,USB-C Hub,4.0,1899,0.15,UPI,Delivered
+O10972,21/06/2025,Asha Das,Jaipur,Electronics,Wireless Mouse,5.0,799,0.05,UPI,Delivered
+O10978,2025-06-23,Manoj Das,Mumbai,Clothing,Hoodie,1.0,1799,0.1,UPI,Delivered
+O10988,2025-06-25,Ravi Sharma,Chennai,Electronics,Bluetooth Headphones,5.0,2499,0.0,Card,Delivered
+O11019,2025-07-01,Priya Kumar,Mumbai,Clothing,Cotton T-Shirt,3.0,₹599,0.0,Cash on Delivery,Delivered
+O11023,2025-07-02,Ganesh Patel,Mumbai,Clothing,Cotton T-Shirt,5.0,599,0.1,Cash on Delivery,Delivered
+O11023,2025-07-02,Ganesh Patel,Mumbai,Clothing,Cotton T-Shirt,5.0,599,0.1,Cash on Delivery,Delivered
+O11029,2025-07-03,Kavin Das,Bengaluru,Furniture,Bookshelf,2.0,4599,0.1,UPI,Delivered
+O11030,2025-07-03,Priya Gupta,Hyderabad,Electronics,USB-C Hub,1.0,1899,0.1,UPI,Delivered
+O11035,2025-07-03,Divya Pillai,Delhi,Office Supplies,Notebook Pack (5),4.0,299,0.0,Cash on Delivery,Delivered
+O11039,04-Jul-2025,Keerthi Rao,Hyderabad,Clothing,Formal Shirt,1.0,1299,0.0,Cash on Delivery,Delivered
+O11052,2025-07-06,Karthik Reddy,Jaipur,Furniture,Bookshelf,1.0,4599,0.15,Card,Delivered
+O11058,2025-07-08,Meena Rao,Delhi,Office Supplies,Whiteboard,10.0,1499,,Cash on Delivery,Delivered
+O11076,2025-07-11,Kavin Menon,Mumbai,office supplies,Notebook Pack (5),3.0,₹299,0.0,Card,Delivered
+O11078,2025-07-11,Pooja Pillai,CHANDIGARH,Clothing,Hoodie,1.0,"₹1,799",0.0,Cash on Delivery,Delivered
+O11083,2025-07-13,Nila Iyer,Chandigarh,Office Supplies,Stapler,15.0,249,0.0,Cash on Delivery,Delivered
+O11097,2025-07-15,,Chandigarh,Office Supplies,Stapler,3.0,249,0.15,UPI,Delivered
+O11107,2025-07-17,Deepa Reddy,Delhi,Office Supplies,Gel Pens (10),5.0,₹199,0.0,Net Banking,Returned
+O11112,2025-07-17,Keerthi Rao,Hyderabad,Office Supplies,Notebook Pack (5),3.0,₹299,0.1,UPI,Delivered
+O11121,2025-07-18,Rahul Iyer,Mumbai,Electronics,Wireless Mouse,1.0,799,0.1,Card,Delivered
+O11126,2025-07-19,Harini Pillai,Chandigarh,Electronics,Smart Watch,1.0,4999,0.0,UPI,Delivered
+O11127,2025-07-20,Sara Das,Ahmedabad,Office Supplies,Stapler,5.0,249,0.1,UPI,Delivered
+O11133,2025-07-20,Pooja Rao,Hyderabad,Furniture,Bookshelf,2.0,4599,0.0,UPI,Delivered
+O11137,2025-07-21,Suresh Menon,Delhi,Electronics,Smart Watch,2.0,4999,0.0,Card,Cancelled
+O11152,2025-07-24,Suresh Patel,,Office Supplies,Notebook Pack (5),15.0,299,0.1,UPI,Delivered
+O11154,24-Jul-2025,Rahul Reddy,Pune,Clothing,Denim Jeans,3.0,1499,0.1,Cash on Delivery,Returned
+O11168,2025-07-27,Sara Kumar,DELHI,Electronics,Bluetooth Headphones,1.0,2499,0.0,UPI,Delivered
+O11179,2025-07-29,Divya Menon,bengaluru,Electronics,Bluetooth Headphones,5.0,2499,0.0,UPI,Delivered
+O11180,2025-07-29,Anjali Sharma,Hyderabad,Electronics,Bluetooth Headphones,1.0,2499,0.0,Cash on Delivery,Delivered
+O11184,2025-07-29,Rahul Singh,Bhubaneswar,Clothing,Denim Jeans,1.0,1499,0.1,UPI,Delivered
+O11192,2025-07-31,Swathi Pillai,Delhi,Office Supplies,Notebook Pack (5),6.0,299,0.15,UPI,Delivered
+O11206,2025-08-03,Divya Sharma,Hyderabad,Office Supplies,Printer Paper A4,6.0,399,0.05,Net Banking,Delivered
+O11209,2025-08-03,Arun Iyer,Bengaluru,Clothing,Denim Jeans,3.0,1499,0.1,Net Banking,Delivered
+O11227,2025-08-07,Keerthi Sharma,Mumbai,Electronics,USB-C Hub,5.0,1899,0.0,UPI,Returned
+O11229,2025-08-07,Ajay Kumar, Chennai ,Electronics,Smart Watch,2.0,4999,0.1,UPI,Delivered
+O11235,08-Aug-2025,Suresh Menon,JAIPUR,Office Supplies,Whiteboard,9.0,"₹1,499",0.0,Cash on Delivery,Delivered
+O11270,2025-08-12,Suresh Patel,Hyderabad,Clothing,Denim Jeans,2.0,1499,0.1,Card,Delivered
+O11272,13-Aug-2025,Anjali Rao,Chennai,Furniture,Desk Lamp,2.0,1199,0.1,Card,Returned
+O11293,2025-08-15,Ajay Menon,Madurai,Clothing,Running Shoes,4.0,2999,0.0,Cash on Delivery,Delivered
+O11293,2025-08-15,Ajay Menon,Madurai,Clothing,Running Shoes,4.0,2999,0.0,Cash on Delivery,Delivered
+O11295,2025-08-16,Meena Iyer,Patna,Office Supplies,Whiteboard,2.0,1499,0.0,Card,Delivered
+O11297,2025-08-16,Arun Reddy,Delhi,Furniture,Office Chair,1.0,"₹6,499",0.0,Net Banking,Delivered
+O11302,2025-08-16,Deepa Rao,Delhi,Furniture,Study Table,4.0,8999,0.0,UPI,Delivered
+O11302,2025-08-16,Deepa Rao,Delhi,Furniture,Study Table,4.0,8999,0.0,UPI,Delivered
+O11305,2025-08-17,Ajay Sharma,Lucknow,Electronics,USB-C Hub,2.0,1899,0.0,Card,Delivered
+O11314,2025-08-18,Pooja Nair,Hyderabad,Electronics,Wireless Mouse,1.0,799,0.1,UPI,Delivered
+O11316,2025-08-18,Harini Pillai,Chandigarh,Clothing,Denim Jeans,5.0,1499,0.0,UPI,Delivered
+O11325,2025-08-21,Ganesh Patel,Mumbai,Electronics,Wireless Mouse,1.0,799,0.0,Card,Delivered
+O11331,2025-08-22,Ajay Pillai,Kolkata,Office Supplies,Whiteboard,3.0,1499,0.15,Cash on Delivery,Delivered
+O11345,2025-08-23,Asha Iyer,Kolkata,Electronics,Wireless Mouse,2.0,799,0.0,UPI,Delivered
+O11354,25-Aug-2025,Anjali Kumar,Bengaluru,Clothing,Denim Jeans,1.0,1499,0.15,Card,Delivered
+O11369,2025-08-27,Divya Gupta,Bengaluru,Clothing,Denim Jeans,3.0,1499,0.0,UPI,Delivered
+O11370,2025-08-28,Lakshmi Das,Hyderabad,Office Supplies,Notebook Pack (5),6.0,299,0.0,UPI,Delivered
+O11390,2025-08-31,Harini Pillai,Chandigarh,Office Supplies,Stapler,3.0,249,0.1,UPI,Delivered
+O11391,2025-08-31,Keerthi Patel,Madurai,Electronics,Wireless Mouse,,799,0.05,Card,Delivered
+O11394,01-Sep-2025,Keerthi Sharma,Delhi,Furniture,Bookshelf,1.0,4599,,Card,Cancelled
+O11402,2025-09-02,Keerthi Nair,Kolkata,Office Supplies,Whiteboard,10.0,"₹1,499",0.15,,Delivered
+O11406,02-Sep-2025,Ajay Sharma,Pune,Office Supplies,Printer Paper A4,1.0,399,0.05,Card,Delivered
+O11414,03/09/2025,Nila Sharma,chennai,Office Supplies,Notebook Pack (5),6.0,₹299,0.15,UPI,Delivered
+O11420,04-Sep-2025,Priya Rao,Ahmedabad,Clothing,Hoodie,1.0,1799,0.0,Cash on Delivery,Delivered
+O11426,2025-09-04,Pooja Reddy,Hyderabad,Office Supplies,Gel Pens (10),6.0,199,0.0,UPI,Delivered
+O11431,2025-09-06,Ravi Reddy,Lucknow,Electronics,Bluetooth Headphones,2.0,2499,0.1,UPI,Delivered
+O11435,2025-09-06,Ajay Patel,Bengaluru,Furniture,Study Table,1.0,8999,0.1,Card,Delivered
+O11443,2025-09-08,Sara Iyer,Coimbatore,Electronics,Smart Watch,3.0,4999,0.0,Card,Delivered
+O11449,2025-09-08,Suresh Patel, Hyderabad ,Furniture,Office Chair,1.0,6499,0.0,UPI,Delivered
+O11459,2025-09-10,Kavin Nair,Pune,Electronics,USB-C Hub,1.0,1899,0.1,Cash on Delivery,Delivered
+O11491,2025-09-14,Keerthi Nair,Kolkata,Clothing,Cotton T-Shirt,2.0,599,0.15,Card,Delivered
+O11494,2025-09-15,Swathi Gupta,Chennai,Furniture,Study Table,1.0,8999,0.0,UPI,Delivered
+O11496,2025-09-15,Asha Menon,Pune,Clothing,Backpack,3.0,1599,0.1,UPI,Delivered
+O11508,2025-09-17,Meena Pillai,Delhi,Furniture,Bookshelf,4.0,4599,0.0,UPI,Returned
+O11510,2025-09-17,Harini Sharma,Delhi,Clothing,Hoodie,1.0,1799,0.0,UPI,Delivered
+O11514,2025-09-18,Ganesh Rao,Pune,Clothing,Hoodie,2.0,1799,0.0,Card,Delivered
+O11518,18-Sep-2025,Keerthi Singh,Delhi,Clothing,Cotton T-Shirt,1.0,599,0.05,Card,Delivered
+O11529,2025-09-20,Swathi Sharma,Bengaluru,Electronics,Smart Watch,3.0,4999,0.1,UPI,Delivered
+O11532,2025-09-21,Sara Singh,Delhi,Clothing,Hoodie,1.0,1799,0.0,UPI,Delivered
+O11534,2025-09-21,Harini Iyer,Pune,Furniture,Bookshelf,1.0,"₹4,599",0.0,UPI,Delivered
+O11536,2025-09-21,Ravi Sharma,Chennai,Clothing,Hoodie,,1799,0.0,UPI,Delivered
+O11538,2025-09-22,Nila Singh,Bengaluru,Clothing,Backpack,1.0,1599,0.15,Net Banking,Delivered
+O11543,2025-09-23,Meena Rao, Delhi ,Office Supplies,Whiteboard,4.0,1499,0.1,Cash on Delivery,Delivered
+O11544,2025-09-23,Priya Sharma,Mumbai,Electronics,Wireless Mouse,5.0,799,0.0,Cash on Delivery,Delivered
+O11547,2025-09-23,Sara Das,Ahmedabad,Clothing,Formal Shirt,1.0,1299,0.05,Card,Delivered
+O11554,2025-09-24,Sara Iyer,Coimbatore,Office Supplies,Notebook Pack (5),15.0,299,0.0,UPI,Delivered
+O11566,2025-09-26,Kavin Patel,Madurai,Electronics,Power Bank 10000mAh,3.0,1299,0.05,UPI,Delivered
+O11572,2025-09-27,Ravi Nair,Chandigarh,Electronics,Bluetooth Headphones,4.0,2499,0.0,UPI,Delivered
+O11576,2025-09-28,Rahul Patel,Mumbai,Office Supplies,Gel Pens (10),8.0,199,0.05,Card,Delivered
+O11583,2025-09-28,Harini Kumar,Bengaluru,Clothing,Denim Jeans,1.0,1499,0.15,UPI,Delivered
+O11591,29/09/2025,Ravi Nair, Chandigarh ,Electronics,USB-C Hub,2.0,1899,0.0,,Delivered
+O11597,2025-09-30,Vijay Das,Kolkata,Clothing,Backpack,5.0,1599,0.1,Cash on Delivery,Delivered
+O11599,2025-09-30,,Kolkata,Office Supplies,Stapler,12.0,249,,Net Banking,Delivered
+O11605,2025-10-02,Nila Nair,Mumbai,Clothing,Formal Shirt,1.0,1299,0.15,Card,Delivered
+O11610,2025-10-02,Swathi Pillai,Delhi,Electronics,Power Bank 10000mAh,1.0,1299,0.15,UPI,Delivered
+O11612,2025-10-02,Priya Sharma,Mumbai,Office Supplies,Stapler,5.0,249,0.05,UPI,Delivered
+O11615,2025-10-03,Deepa Das,Chennai,Clothing,Formal Shirt,3.0,1299,0.15,UPI,Delivered
+O11625,2025-10-04,Deepa Sharma,Bhubaneswar,Electronics,Power Bank 10000mAh,2.0,1299,0.05,UPI,Delivered
+O11637,2025-10-05,Anjali Sharma,Hyderabad,Furniture,Study Table,4.0,8999,0.0,UPI,Delivered
+O11641,2025-10-05,Rahul Nair,Bengaluru,Office Supplies,Notebook Pack (5),2.0,299,0.15,UPI,Delivered
+O11643,2025-10-06,Kavin Nair,Pune,Office Supplies,Notebook Pack (5),3.0,299,0.0,UPI,Delivered
+O11649,2025-10-06,Ajay Sharma,Pune,Furniture,Bookshelf,1.0,4599,0.1,UPI,Delivered
+O11654,2025-10-07,Nila Patel,,Furniture,Office Chair,2.0,6499,0.05,Net Banking,Delivered
+O11657,2025-10-07,Karthik Das,Delhi,Office Supplies,Gel Pens (10),3.0,199,0.0,UPI,Returned
+O11662,08/10/2025,Sara Das,Coimbatore,Clothing,Hoodie,3.0,1799,0.0,Card,Delivered
+O11666,08/10/2025,Asha Iyer,Kolkata,Clothing,Running Shoes,2.0,2999,0.0,UPI,Delivered
+O11673,2025-10-09,Deepa Reddy,Delhi,Furniture,Desk Lamp,2.0,1199,0.0,UPI,Delivered
+O11675,2025-10-09,Arun Reddy,,Electronics,Bluetooth Headphones,,"₹2,499",0.0,Card,Delivered
+O11676,2025-10-10,Ajay Das,Bengaluru,Office Supplies,Stapler,2.0,249,0.0,Net Banking,Delivered
+O11679,2025-10-10,Keerthi Sharma,Mumbai,Clothing,Cotton T-Shirt,1.0,599,0.0,UPI,Delivered
+O11689,2025-10-11,Ganesh Sharma,Mumbai,Electronics,Wireless Mouse,2.0,799,0.05,UPI,Returned
+O11698,2025-10-13,Priya Rao,Ahmedabad,Electronics,Wireless Mouse,1.0,799,0.0,Card,Delivered
+O11722,15/10/2025,Ravi Reddy,lucknow,Electronics,Bluetooth Headphones,1.0,"₹2,499",0.0,UPI,Delivered
+O11745,2025-10-17,Pooja Nair,Hyderabad,Electronics,USB-C Hub,1.0,1899,0.1,Card,Returned
+O11748,2025-10-17,Vijay Singh,Chennai,Office Supplies,Whiteboard,3.0,1499,0.0,UPI,Delivered
+O11761,2025-10-19,Nila Sharma,Chennai,Office Supplies,Notebook Pack (5),10.0,₹299,0.15,Net Banking,Returned
+O11766,2025-10-20,Nila Patel,Delhi,Electronics,USB-C Hub,1.0,1899,0.1,UPI,Delivered
+O11769,2025-10-20,Divya Pillai,Delhi,Clothing,Formal Shirt,1.0,1299,0.0,UPI,Returned
+O11773,2025-10-21,Meena Iyer,Coimbatore,Clothing,Hoodie,1.0,1799,0.0,Card,Delivered
+O11775,2025-10-21,Ajay Patel,Bengaluru,electronics,Wireless Mouse,2.0,799,0.0,Card,Delivered
+O11776,2025-10-21,Karthik Pillai,Delhi,Electronics,USB-C Hub,4.0,"₹1,899",0.1,UPI,Delivered
+O11781,2025-10-21,Divya Nair,Mumbai,Furniture,Study Table,2.0,8999,0.15,UPI,Delivered
+O11795,23-Oct-2025,Swathi Sharma,Bengaluru,Electronics,Smart Watch,2.0,4999,0.05,Cash on Delivery,Delivered
+O11810,2025-10-25,Arun Reddy,Chennai,Clothing,Cotton T-Shirt,4.0,599,0.0,Cash on Delivery,Delivered
+O11832,2025-10-27,Keerthi Rao,Bengaluru,Office Supplies,Whiteboard,4.0,1499,0.0,UPI,Delivered
+O11835,28-Oct-2025,Pooja Gupta,Chandigarh,Electronics,Smart Watch,5.0,4999,0.0,Cash on Delivery,Delivered
+O11837,2025-10-28,Meena Iyer,coimbatore,Office Supplies,Whiteboard,2.0,1499,0.0,UPI,Delivered
+O11839,2025-10-28,Ajay Rao,Ahmedabad,Electronics,USB-C Hub,2.0,1899,0.0,UPI,Delivered
+O11852,2025-10-30,Nila Patel,Delhi,Office Supplies,Whiteboard,1.0,1499,0.1,UPI,Delivered
+O11861,2025-10-31,Swathi Das,Mumbai,Electronics,Bluetooth Headphones,2.0,2499,0.0,Card,Returned
+O11870,2025-11-01,Rahul Kumar,Delhi,Electronics,Power Bank 10000mAh,4.0,1299,0.0,Card,Delivered
+O11874,2025-11-01,Ajay Nair,Chennai,Office Supplies,Stapler,4.0,249,0.15,Net Banking,Delivered
+O11883,2025-11-02,Kavin Nair,Pune,Electronics,USB-C Hub,1.0,1899,0.0,UPI,Delivered
+O11893,2025-11-03,Vijay Das,Kolkata,Furniture,Desk Lamp,3.0,1199,0.0,Cash on Delivery,Delivered
+O11894,2025-11-03,Meena Rao,Madurai,clothing,Backpack,4.0,1599,0.05,UPI,Delivered
+O11897,2025-11-03,Rahul Reddy,Kolkata,Clothing,Running Shoes,1.0,2999,0.15,UPI,Delivered
+O11897,2025-11-03,Rahul Reddy,Kolkata,Clothing,Running Shoes,1.0,2999,0.15,UPI,Delivered
+O11913,05/11/2025,Karthik Patel,Hyderabad,Clothing,Hoodie,3.0,1799,0.0,Card,Delivered
+O11919,2025-11-05,Suresh Menon,Jaipur,Electronics,Wireless Mouse,1.0,799,0.0,UPI,Delivered
+O11937,2025-11-06,Deepa Reddy,Delhi,Furniture,Study Table,,8999,0.1,Card,Delivered
+O11945,2025-11-07,Suresh Patel,Hyderabad,Electronics,Bluetooth Headphones,4.0,2499,0.0,Net Banking,Delivered
+O11951,2025-11-08,Priya Iyer,Mumbai,Office Supplies,Notebook Pack (5),1.0,299,0.1,Cash on Delivery,Delivered
+O11954,2025-11-09,Deepa Sharma,Bhubaneswar,Electronics,Power Bank 10000mAh,3.0,1299,0.0,Card,Delivered
+O11958,09/11/2025,Swathi Gupta,Pune,Office Supplies,Whiteboard,4.0,1499,0.05,UPI,Returned
+O11962,10/11/2025,Nila Patel,Delhi,Furniture,Office Chair,2.0,6499,0.0,Net Banking,Delivered
+O11966,2025-11-10,Karthik Pillai,DELHI,Clothing,Cotton T-Shirt,3.0,599,,Card,Delivered
+O11968,2025-11-10,,Chandigarh,Office Supplies,Notebook Pack (5),15.0,299,0.0,,Delivered
+O11972,10/11/2025,Ajay Nair,chennai,Furniture,Study Table,1.0,8999,0.0,UPI,Delivered
+O11973,2025-11-10,Karthik Patel,Hyderabad,Clothing,Denim Jeans,1.0,1499,0.0,,Delivered
+O11973,2025-11-10,Karthik Patel,Hyderabad,Clothing,Denim Jeans,1.0,1499,0.0,,Delivered
+O11975,2025-11-11,Ravi Sharma,Chennai,office supplies,Whiteboard,15.0,1499,0.0,Card,Delivered
+O11990,2025-11-12,Vijay Sharma,Bengaluru,Clothing,Cotton T-Shirt,2.0,599,0.0,UPI,Delivered
+O11990,2025-11-12,Vijay Sharma,Bengaluru,Clothing,Cotton T-Shirt,2.0,599,0.0,UPI,Delivered
+O11991,12/11/2025,Ajay Nair,Chennai,Furniture,Office Chair,2.0,6499,0.1,Cash on Delivery,Delivered
+O12012,2025-11-13,Pooja Nair,Hyderabad,Furniture,Bookshelf,2.0,4599,0.0,UPI,Delivered
+O12015,2025-11-13,Keerthi Kumar,Bengaluru,Office Supplies,Gel Pens (10),4.0,199,0.0,UPI,Delivered
+O12016,2025-11-14,Harini Iyer,Pune,Clothing,Denim Jeans,2.0,1499,0.0,Cash on Delivery,Delivered
+O12037,2025-11-15,Ganesh Patel,Mumbai,Clothing,Backpack,3.0,1599,0.15,UPI,Delivered
+O12039,2025-11-16,Pooja Gupta,Chandigarh,Office Supplies,Stapler,1.0,249,0.0,Card,Delivered
+O12041,2025-11-16,Swathi Gupta,Chennai,Office Supplies,Whiteboard,2.0,1499,0.1,Net Banking,Delivered
+O12046,2025-11-17,Meena Rao,Madurai,Office Supplies,Gel Pens (10),8.0,₹199,0.0,UPI,Delivered
+O12051,2025-11-18,Keerthi Gupta,Jaipur,Office Supplies,Notebook Pack (5),6.0,299,0.0,Card,Delivered
+O12052,18/11/2025,Keerthi Sharma,Mumbai,Furniture,Office Chair,1.0,6499,0.0,Card,Delivered
+O12052,18/11/2025,Keerthi Sharma,Mumbai,Furniture,Office Chair,1.0,6499,0.0,Card,Delivered
+O12053,2025-11-18,Ganesh Pillai,Chennai,Electronics,Bluetooth Headphones,4.0,2499,0.1,,Cancelled
+O12055,2025-11-18,Priya Iyer,Mumbai,Clothing,Formal Shirt,1.0,1299,0.05,Card,Delivered
+O12058,2025-11-18,Divya Singh,Bengaluru,Office Supplies,Notebook Pack (5),5.0,299,0.0,Cash on Delivery,Delivered
+O12066,2025-11-19,Pooja Pillai,Chandigarh,Office Supplies,Whiteboard,3.0,1499,0.1,Card,Delivered
+O12069,2025-11-19,Swathi Sharma,Jaipur,clothing,Cotton T-Shirt,3.0,599,0.0,Card,Delivered
+O12076,2025-11-20,Swathi Sharma,Chennai,Electronics,Power Bank 10000mAh,4.0,1299,0.15,Cash on Delivery,Delivered
+O12078,2025-11-20,Keerthi Patel,Bhubaneswar,Office Supplies,Whiteboard,3.0,1499,0.0,UPI,Delivered
+O12079,21-Nov-2025,Ajay Gupta,PUNE,Clothing,Running Shoes,2.0,2999,0.1,UPI,Delivered
+O12083,2025-11-21,Deepa Sharma,Mumbai,Office Supplies,Printer Paper A4,4.0,399,0.0,UPI,Delivered
+O12105,2025-11-24,Ganesh Rao,Pune,Electronics,Bluetooth Headphones,,2499,0.1,,Delivered
+O12106,2025-11-24,Divya Pillai,Delhi,Electronics,Smart Watch,2.0,4999,0.15,UPI,Delivered
+O12107,2025-11-24,Rahul Kumar,,electronics,Power Bank 10000mAh,2.0,1299,0.0,Card,Delivered
+O12114,2025-11-25,Rahul Kumar,Delhi,Electronics,Power Bank 10000mAh,4.0,"₹1,299",0.15,UPI,Delivered
+O12115,2025-11-25,Rahul Kumar,Delhi,Electronics,USB-C Hub,1.0,1899,0.0,UPI,Delivered
+O12117,2025-11-25,Anjali Rao,Chennai,Office Supplies,Notebook Pack (5),6.0,299,0.1,Card,Delivered
+O12117,2025-11-25,Anjali Rao,Chennai,Office Supplies,Notebook Pack (5),6.0,299,0.1,Card,Delivered
+O12132,26-Nov-2025,Lakshmi Das,Hyderabad,Electronics,USB-C Hub,2.0,1899,0.1,Card,Delivered
+O12136,2025-11-27,Rahul Reddy,Kolkata,Furniture,Desk Lamp,1.0,1199,0.0,Net Banking,Delivered
+O12138,2025-11-27,Keerthi Rao,Bengaluru,Electronics,Bluetooth Headphones,4.0,2499,0.0,UPI,Delivered
+O12148,28/11/2025,Divya Menon,Bengaluru,Electronics,Wireless Mouse,2.0,799,0.0,UPI,Delivered
+O12150,2025-11-28,Kavin Patel,Madurai,Electronics,Power Bank 10000mAh,-1,1299,0.0,Card,Delivered
+O12154,2025-11-28,Anjali Pillai,Ahmedabad,Electronics,Wireless Mouse,1.0,799,0.0,UPI,Delivered
+O12163,2025-11-29,Nila Sharma,Chennai,Furniture,Bookshelf,2.0,4599,0.0,Net Banking,Delivered
+O12166,2025-11-30,Rahul Kumar,Mumbai,Office Supplies,Gel Pens (10),3.0,199,0.0,UPI,Delivered
+O12167,2025-11-30,Nila Nair,mumbai,Office Supplies,Stapler,9.0,249,0.15,Card,Delivered
+O12173,2025-12-01,Deepa Sharma,Bhubaneswar,furniture,Bookshelf,2.0,4599,0.0,Cash on Delivery,Delivered
+O12198,2025-12-04,Ravi Nair,Chandigarh,Clothing,Running Shoes,5.0,2999,0.0,Card,Delivered
+O12221,2025-12-07,Nila Reddy,Kolkata,Clothing,Running Shoes,2.0,2999,0.0,Card,Returned
+O12222,2025-12-07,Keerthi Sharma,Chennai,Clothing,Formal Shirt,2.0,1299,0.1,UPI,Delivered
+O12227,2025-12-08,Harini Kumar,Bengaluru,Electronics,USB-C Hub,2.0,1899,0.0,Net Banking,Delivered
+O12234,09-Dec-2025,Anjali Rao,CHENNAI,Clothing,Cotton T-Shirt,1.0,599,0.15,Cash on Delivery,Delivered
+O12240,2025-12-09,Ravi Sharma,Kolkata,Electronics,Bluetooth Headphones,1.0,2499,0.05,Net Banking,Delivered
+O12242,09-Dec-2025,Priya Rao,Delhi,Clothing,Hoodie,2.0,1799,0.0,UPI,Delivered
+O12248,2025-12-10,Ajay Rao,Mumbai,Office Supplies,Notebook Pack (5),8.0,299,0.15,Net Banking,Delivered
+O12255,2025-12-12,Harini Iyer,Pune,Clothing,Backpack,1.0,1599,0.0,UPI,Delivered
+O12273,2025-12-14,Vijay Singh,Coimbatore,Furniture,Study Table,2.0,8999,0.0,UPI,Cancelled
+O12287,2025-12-16,Divya Menon,,Electronics,Power Bank 10000mAh,1.0,1299,0.0,Card,Cancelled
+O12300,2025-12-18,Keerthi Rao,Lucknow,Electronics,Smart Watch,1.0,4999,0.15,UPI,Delivered
+O12301,2025-12-18,Arun Reddy,Chennai,Clothing,Running Shoes,1.0,2999,0.1,UPI,Delivered
+O12308,2025-12-19,Rahul Reddy,Pune,Electronics,Power Bank 10000mAh,4.0,1299,0.0,Cash on Delivery,Delivered
+O12311,2025-12-19,Swathi Rao,Pune,Clothing,Cotton T-Shirt,1.0,599,0.0,UPI,Delivered
+O12315,2025-12-20,Harini Sharma,Delhi,Office Supplies,Stapler,4.0,249,0.05,UPI,Delivered
+O12317,2025-12-20,Rahul Reddy,kolkata,Clothing,Cotton T-Shirt,3.0,599,0.0,Cash on Delivery,Delivered
+O12333,2025-12-22,Manoj Gupta,Lucknow,Electronics,Wireless Mouse,-1,799,0.05,UPI,Delivered
+O12344,2025-12-24,Kavin Menon,Mumbai,Electronics,Smart Watch,3.0,4999,0.1,UPI,Delivered
+O12353,2025-12-26,Swathi Sharma,Jaipur,Office Supplies,Stapler,3.0,249,0.0,Card,Delivered
+O12353,2025-12-26,Swathi Sharma,Jaipur,Office Supplies,Stapler,3.0,249,0.0,Card,Delivered
+O12355,2025-12-26,Nila Patel,Delhi,Office Supplies,Gel Pens (10),1.0,199,0.0,Cash on Delivery,Delivered
+O12361,26/12/2025,Ganesh Patel,Mumbai,Furniture,Bookshelf,2.0,4599,0.05,Cash on Delivery,Returned
+O12361,26/12/2025,Ganesh Patel,Mumbai,Furniture,Bookshelf,2.0,4599,0.05,Cash on Delivery,Returned
+O12372,2025-12-27,Pooja Pillai,Chandigarh,Office Supplies,Gel Pens (10),1.0,199,0.05,Net Banking,Delivered
+O12375,28-Dec-2025,Manoj Das,Mumbai,Clothing,Hoodie,3.0,1799,0.0,UPI,Cancelled
+O12382,2025-12-30,Keerthi Patel,Madurai,Office Supplies,Gel Pens (10),4.0,199,0.0,UPI,Delivered

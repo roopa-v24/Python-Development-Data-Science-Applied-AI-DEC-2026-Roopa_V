@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,unit_cost
+P01,Wireless Mouse,Electronics,799,480
+P02,Bluetooth Headphones,Electronics,2499,1550
+P03,Power Bank 10000mAh,Electronics,1299,820
+P04,Smart Watch,Electronics,4999,3400
+P05,USB-C Hub,Electronics,1899,1100
+P06,Office Chair,Furniture,6499,4300
+P07,Study Table,Furniture,8999,6100
+P08,Bookshelf,Furniture,4599,3000
+P09,Desk Lamp,Furniture,1199,700
+P10,Notebook Pack (5),Office Supplies,299,150
+P11,Gel Pens (10),Office Supplies,199,90
+P12,Stapler,Office Supplies,249,120
+P13,Printer Paper A4,Office Supplies,399,260
+P14,Whiteboard,Office Supplies,1499,900
+P15,Cotton T-Shirt,Clothing,599,280
+P16,Denim Jeans,Clothing,1499,800
+P17,Formal Shirt,Clothing,1299,650
+P18,Hoodie,Clothing,1799,950
+P19,Running Shoes,Clothing,2999,1700
+P20,Backpack,Clothing,1599,850

@@ -1,0 +1,223 @@
+{
+  "company": "Upsynz Retail",
+  "year": 2025,
+  "currency": "INR",
+  "regions": [
+    {
+      "region": "North",
+      "manager": "Rahul Sharma",
+      "monthly_targets": [
+        {
+          "month": "2025-01",
+          "target_revenue": 160000
+        },
+        {
+          "month": "2025-02",
+          "target_revenue": 169000
+        },
+        {
+          "month": "2025-03",
+          "target_revenue": 159000
+        },
+        {
+          "month": "2025-04",
+          "target_revenue": 269000
+        },
+        {
+          "month": "2025-05",
+          "target_revenue": 165000
+        },
+        {
+          "month": "2025-06",
+          "target_revenue": 183000
+        },
+        {
+          "month": "2025-07",
+          "target_revenue": 163000
+        },
+        {
+          "month": "2025-08",
+          "target_revenue": 220000
+        },
+        {
+          "month": "2025-09",
+          "target_revenue": 253000
+        },
+        {
+          "month": "2025-10",
+          "target_revenue": 324000
+        },
+        {
+          "month": "2025-11",
+          "target_revenue": 293000
+        },
+        {
+          "month": "2025-12",
+          "target_revenue": 302000
+        }
+      ]
+    },
+    {
+      "region": "South",
+      "manager": "Lakshmi Iyer",
+      "monthly_targets": [
+        {
+          "month": "2025-01",
+          "target_revenue": 298000
+        },
+        {
+          "month": "2025-02",
+          "target_revenue": 183000
+        },
+        {
+          "month": "2025-03",
+          "target_revenue": 328000
+        },
+        {
+          "month": "2025-04",
+          "target_revenue": 378000
+        },
+        {
+          "month": "2025-05",
+          "target_revenue": 459000
+        },
+        {
+          "month": "2025-06",
+          "target_revenue": 365000
+        },
+        {
+          "month": "2025-07",
+          "target_revenue": 272000
+        },
+        {
+          "month": "2025-08",
+          "target_revenue": 344000
+        },
+        {
+          "month": "2025-09",
+          "target_revenue": 358000
+        },
+        {
+          "month": "2025-10",
+          "target_revenue": 482000
+        },
+        {
+          "month": "2025-11",
+          "target_revenue": 569000
+        },
+        {
+          "month": "2025-12",
+          "target_revenue": 347000
+        }
+      ]
+    },
+    {
+      "region": "East",
+      "manager": "Suresh Das",
+      "monthly_targets": [
+        {
+          "month": "2025-01",
+          "target_revenue": 66000
+        },
+        {
+          "month": "2025-02",
+          "target_revenue": 70000
+        },
+        {
+          "month": "2025-03",
+          "target_revenue": 32000
+        },
+        {
+          "month": "2025-04",
+          "target_revenue": 64000
+        },
+        {
+          "month": "2025-05",
+          "target_revenue": 91000
+        },
+        {
+          "month": "2025-06",
+          "target_revenue": 93000
+        },
+        {
+          "month": "2025-07",
+          "target_revenue": 91000
+        },
+        {
+          "month": "2025-08",
+          "target_revenue": 76000
+        },
+        {
+          "month": "2025-09",
+          "target_revenue": 110000
+        },
+        {
+          "month": "2025-10",
+          "target_revenue": 87000
+        },
+        {
+          "month": "2025-11",
+          "target_revenue": 117000
+        },
+        {
+          "month": "2025-12",
+          "target_revenue": 138000
+        }
+      ]
+    },
+    {
+      "region": "West",
+      "manager": "Anjali Patel",
+      "monthly_targets": [
+        {
+          "month": "2025-01",
+          "target_revenue": 180000
+        },
+        {
+          "month": "2025-02",
+          "target_revenue": 132000
+        },
+        {
+          "month": "2025-03",
+          "target_revenue": 270000
+        },
+        {
+          "month": "2025-04",
+          "target_revenue": 174000
+        },
+        {
+          "month": "2025-05",
+          "target_revenue": 198000
+        },
+        {
+          "month": "2025-06",
+          "target_revenue": 139000
+        },
+        {
+          "month": "2025-07",
+          "target_revenue": 224000
+        },
+        {
+          "month": "2025-08",
+          "target_revenue": 220000
+        },
+        {
+          "month": "2025-09",
+          "target_revenue": 213000
+        },
+        {
+          "month": "2025-10",
+          "target_revenue": 172000
+        },
+        {
+          "month": "2025-11",
+          "target_revenue": 323000
+        },
+        {
+          "month": "2025-12",
+          "target_revenue": 366000
+        }
+      ]
+    }
+  ]
+}

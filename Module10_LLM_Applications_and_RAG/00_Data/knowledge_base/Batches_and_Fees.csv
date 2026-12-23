@@ -1,0 +1,7 @@
+batch_id,location,mode,start_date,timing,fee_inr,seats
+B-2611-CHN-WD,Chennai centre,offline,2026-11-23,Weekday 7-9 pm,48000,30
+B-2611-ONL-WD,Online,online,2026-11-23,Weekday 7-9 pm,42000,60
+B-2612-CHN-WE,Chennai centre,offline,2026-12-05,Weekend 10 am-1 pm,48000,25
+B-2612-ONL-WE,Online,online,2026-12-05,Weekend 10 am-1 pm,42000,60
+B-2701-CHN-WD,Chennai centre,offline,2027-01-11,Weekday 7-9 pm,50000,30
+B-2701-ONL-WE,Online,online,2027-01-16,Weekend 10 am-1 pm,44000,60

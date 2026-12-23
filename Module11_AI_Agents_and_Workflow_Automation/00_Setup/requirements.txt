@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-ollama
+langgraph
+ollama
+pandas
+numpy
+requests
+scikit-learn
+pypdf
+python-docx
+fastapi
+uvicorn
+httpx
+jupyter

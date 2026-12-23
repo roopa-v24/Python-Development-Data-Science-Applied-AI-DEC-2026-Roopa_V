@@ -1,0 +1,31 @@
+ticket_id,text,category
+T001,I paid the second instalment but the portal still shows it as pending.,fees
+T002,Can I get a refund? I joined 3 days ago and the timing doesn't suit me.,fees
+T003,How much is the weekend online batch?,fees
+T004,Is there any discount if I pay the full fee at once?,fees
+T005,My invoice has the wrong GST number.,fees
+T006,I missed two classes because I was sick. Will my attendance be affected?,attendance
+T007,My attendance shows 60% but I attended every session online.,attendance
+T008,What is the minimum attendance for the certificate?,attendance
+T009,I was connected for the whole class but it says absent.,attendance
+T010,Can recordings count towards attendance?,attendance
+T011,Ollama is not starting on my Windows laptop.,technical
+T012,Jupyter notebook kernel keeps dying when I run the RAG notebook.,technical
+T013,pip install chromadb fails with a build error.,technical
+T014,"I can't log in to the learner portal, password reset email never arrives.",technical
+T015,The VS Code Python extension can't find my virtual environment.,technical
+T016,When does placement support start?,placement
+T017,Am I eligible for placement with a 72 percent score?,placement
+T018,How many mock interviews will I get?,placement
+T019,Can you review my resume before the mock interview?,placement
+T020,Which companies hire from Upsynz?,placement
+T021,I want to change from the weekday batch to the weekend batch.,batch
+T022,Are there seats left in the January Chennai batch?,batch
+T023,When does the next online weekend batch start?,batch
+T024,Can I switch from offline to online mode?,batch
+T025,Is the December batch full?,batch
+T026,Who should I talk to about a harassment complaint?,other
+T027,Can I bring a friend to the hackathon?,other
+T028,Is the Chennai centre open on Sunday?,other
+T029,I would like to give feedback about my mentor.,other
+T030,Do you have a parking facility at Anna Nagar?,other

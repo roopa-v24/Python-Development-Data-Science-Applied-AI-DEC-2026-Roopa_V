@@ -1,0 +1,16 @@
+UPSYNZ FULL-STACK DATA AND AI PROGRAMME - SYLLABUS (12 WEEKS)
+
+Week 1  - Python Programming Fundamentals: variables, control flow, functions, files, modules.
+Week 2  - Advanced Python: object-oriented programming, error handling, virtual environments.
+Week 3  - Data Handling with Python: NumPy, pandas, data cleaning.
+Week 4  - Databases and SQL: PostgreSQL, joins, aggregation, indexing.
+Week 5  - Backend Development and REST APIs with FastAPI.
+Week 6  - Data Analytics and Visualization with Matplotlib, Seaborn and Streamlit.
+Week 7  - Machine Learning Fundamentals with scikit-learn.
+Week 8  - Machine Learning Projects and Model Evaluation.
+Week 9  - Generative AI Fundamentals: LLMs, Transformers, Ollama, prompting.
+Week 10 - LLM Applications and Retrieval-Augmented Generation with ChromaDB and FastAPI.
+Week 11 - Capstone project build: teams of three build an end-to-end data or AI product.
+Week 12 - Capstone presentations, final viva and career readiness workshops.
+
+Capstone project: teams submit a working application, a GitHub repository with a README, and a 10-minute demo video. The capstone is presented in week 12 to a panel of mentors and industry guests.

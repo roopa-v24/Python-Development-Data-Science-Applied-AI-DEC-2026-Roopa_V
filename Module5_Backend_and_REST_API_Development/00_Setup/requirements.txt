@@ -1,0 +1,10 @@
+fastapi[standard]
+httpx
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+email-validator
+pwdlib[argon2]
+pyjwt
+python-multipart
+pytest

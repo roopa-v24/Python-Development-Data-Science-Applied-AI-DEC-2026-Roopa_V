@@ -1,0 +1,201 @@
+customer_id,customer_name,segment,city,region,join_date
+C001,Swathi Rao,Consumer,Pune,West,2025-07-07
+C002,Karthik Pillai,Small Business,Delhi,North,2023-11-29
+C003,Sara Das,Corporate,Ahmedabad,West,2025-12-08
+C004,Nila Sharma,Consumer,Mumbai,West,2025-01-16
+C005,Ajay Kumar,Small Business,Chennai,South,2024-08-08
+C006,Meena Iyer,Small Business,Patna,East,2025-08-11
+C007,Priya Sharma,Consumer,Mumbai,West,2024-01-23
+C008,Asha Menon,Corporate,Pune,West,2024-11-18
+C009,Swathi Sharma,Consumer,Bengaluru,South,2023-02-20
+C010,Karthik Das,Small Business,Delhi,North,2025-11-07
+C011,Ajay Menon,Corporate,Madurai,South,2024-06-29
+C012,Vijay Das,Corporate,Kolkata,East,2025-02-15
+C013,Nila Iyer,Consumer,Chandigarh,North,2023-11-04
+C014,Ganesh Rao,Small Business,Pune,West,2025-06-19
+C015,Asha Menon,Consumer,Delhi,North,2022-04-19
+C016,Divya Menon,Consumer,Bengaluru,South,2022-06-16
+C017,Pooja Sharma,Consumer,Jaipur,North,2024-01-11
+C018,Nila Sharma,Corporate,Chennai,South,2024-12-05
+C019,Anjali Pillai,Consumer,Ahmedabad,West,2025-03-27
+C020,Ravi Nair,Small Business,Chandigarh,North,2023-10-05
+C021,Swathi Reddy,Corporate,Mumbai,West,2024-08-06
+C022,Kavin Patel,Consumer,Madurai,South,2024-03-18
+C023,Rahul Singh,Consumer,Bhubaneswar,East,2025-11-04
+C024,Karthik Pillai,Consumer,Kolkata,East,2024-08-12
+C025,Rahul Reddy,Corporate,Pune,West,2023-09-01
+C026,Swathi Pillai,Corporate,Bengaluru,South,2025-11-16
+C027,Sara Kumar,Consumer,Delhi,North,2022-06-06
+C028,Suresh Das,Corporate,Chennai,South,2025-12-08
+C029,Kavin Singh,Consumer,Bengaluru,South,2022-08-13
+C030,Ganesh Sharma,Corporate,Mumbai,West,2023-02-25
+C031,Keerthi Sharma,Small Business,Mumbai,West,2025-04-14
+C032,Keerthi Patel,Corporate,Bhubaneswar,East,2024-12-07
+C033,Asha Pillai,Corporate,Madurai,South,2025-11-17
+C034,Kavin Singh,Corporate,Madurai,South,2024-12-30
+C035,Meena Pillai,Consumer,Delhi,North,2024-07-19
+C036,Keerthi Rao,Consumer,Bengaluru,South,2023-05-21
+C037,Nila Patel,Consumer,Bengaluru,South,2022-01-07
+C038,Deepa Rao,Consumer,Delhi,North,2022-06-30
+C039,Ganesh Kumar,Corporate,Bengaluru,South,2023-03-11
+C040,Deepa Sharma,Corporate,Mumbai,West,2022-03-01
+C041,Priya Rao,Small Business,Delhi,North,2024-01-12
+C042,Priya Rao,Consumer,Ahmedabad,West,2025-02-08
+C043,Sara Iyer,Corporate,Mumbai,West,2025-11-07
+C044,Lakshmi Das,Consumer,Hyderabad,South,2023-12-16
+C045,Vijay Singh,Consumer,Ahmedabad,West,2025-07-01
+C046,Ajay Gupta,Corporate,Pune,West,2025-12-09
+C047,Vijay Singh,Small Business,Coimbatore,South,2025-06-09
+C048,Priya Nair,Corporate,Hyderabad,South,2023-11-10
+C049,Divya Nair,Consumer,Mumbai,West,2023-04-20
+C050,Ajay Patel,Corporate,Bengaluru,South,2025-11-28
+C051,Divya Singh,Consumer,Bengaluru,South,2022-12-20
+C052,Swathi Gupta,Small Business,Chennai,South,2023-08-24
+C053,Priya Patel,Corporate,Pune,West,2022-04-19
+C054,Rahul Iyer,Consumer,Mumbai,West,2025-03-04
+C055,Priya Iyer,Consumer,Mumbai,West,2024-08-06
+C056,Swathi Menon,Consumer,Pune,West,2022-05-04
+C057,Ganesh Rao,Small Business,Delhi,North,2022-11-21
+C058,Swathi Sharma,Consumer,Jaipur,North,2024-03-21
+C059,Harini Kumar,Corporate,Bengaluru,South,2024-02-29
+C060,Sara Singh,Corporate,Chennai,South,2025-03-17
+C061,Lakshmi Sharma,Consumer,Mumbai,West,2023-01-24
+C062,Meena Rao,Consumer,Delhi,North,2025-09-12
+C063,Karthik Reddy,Small Business,Jaipur,North,2023-10-11
+C064,Ajay Sharma,Consumer,Pune,West,2025-04-15
+C065,Harini Pillai,Consumer,Chandigarh,North,2022-12-15
+C066,Suresh Sharma,Corporate,Jaipur,North,2022-02-23
+C067,Kavin Reddy,Corporate,Jaipur,North,2022-03-22
+C068,Anjali Sharma,Small Business,Hyderabad,South,2023-06-29
+C069,Nila Sharma,Consumer,Chennai,South,2025-10-23
+C070,Rahul Kumar,Consumer,Delhi,North,2022-03-13
+C071,Keerthi Kumar,Consumer,Bengaluru,South,2023-06-23
+C072,Meena Iyer,Consumer,Coimbatore,South,2022-06-09
+C073,Pooja Kumar,Consumer,Ahmedabad,West,2025-09-22
+C074,Nila Singh,Consumer,Bengaluru,South,2024-09-12
+C075,Rahul Menon,Consumer,Chennai,South,2025-01-18
+C076,Pooja Nair,Consumer,Hyderabad,South,2024-11-07
+C077,Pooja Reddy,Consumer,Hyderabad,South,2024-08-17
+C078,Swathi Das,Corporate,Mumbai,West,2025-02-03
+C079,Keerthi Gupta,Corporate,Jaipur,North,2022-01-12
+C080,Pooja Gupta,Consumer,Pune,West,2025-06-17
+C081,Rahul Kumar,Consumer,Mumbai,West,2024-12-16
+C082,Sara Iyer,Consumer,Coimbatore,South,2024-12-15
+C083,Harini Iyer,Consumer,Pune,West,2023-07-29
+C084,Arun Iyer,Consumer,Bengaluru,South,2025-03-15
+C085,Deepa Das,Consumer,Chennai,South,2023-07-12
+C086,Ajay Nair,Consumer,Chennai,South,2022-03-13
+C087,Priya Kumar,Consumer,Mumbai,West,2025-08-18
+C088,Asha Nair,Consumer,Delhi,North,2022-12-09
+C089,Ajay Das,Consumer,Bengaluru,South,2022-05-29
+C090,Harini Sharma,Consumer,Delhi,North,2024-06-26
+C091,Divya Gupta,Corporate,Bengaluru,South,2022-12-08
+C092,Divya Kumar,Corporate,Mumbai,West,2025-06-06
+C093,Vikram Pillai,Corporate,Delhi,North,2023-10-10
+C094,Manoj Sharma,Consumer,Coimbatore,South,2022-01-07
+C095,Ganesh Gupta,Corporate,Hyderabad,South,2025-10-21
+C096,Pooja Gupta,Consumer,Chandigarh,North,2024-01-22
+C097,Arun Pillai,Consumer,Madurai,South,2023-01-19
+C098,Karthik Rao,Corporate,Chennai,South,2024-09-15
+C099,Anjali Rao,Consumer,Chennai,South,2024-02-14
+C100,Deepa Singh,Consumer,Bhubaneswar,East,2022-02-13
+C101,Suresh Rao,Corporate,Kolkata,East,2025-01-14
+C102,Keerthi Sharma,Small Business,Mumbai,West,2023-08-09
+C103,Pooja Das,Small Business,Hyderabad,South,2024-10-18
+C104,Karthik Das,Consumer,Bhubaneswar,East,2025-07-31
+C105,Swathi Gupta,Consumer,Pune,West,2024-06-10
+C106,Ganesh Patel,Corporate,Mumbai,West,2024-09-07
+C107,Vijay Nair,Consumer,Delhi,North,2023-01-07
+C108,Manoj Singh,Corporate,Hyderabad,South,2022-12-13
+C109,Arun Reddy,Consumer,Chennai,South,2023-08-29
+C110,Ravi Sharma,Consumer,Kolkata,East,2025-05-30
+C111,Nila Patel,Consumer,Delhi,North,2024-02-05
+C112,Kavin Patel,Corporate,Bengaluru,South,2023-05-24
+C113,Suresh Iyer,Consumer,Hyderabad,South,2025-02-12
+C114,Lakshmi Nair,Consumer,Jaipur,North,2025-05-30
+C115,Rahul Nair,Consumer,Bengaluru,South,2025-08-10
+C116,Keerthi Reddy,Consumer,Ahmedabad,West,2023-03-13
+C117,Nila Nair,Consumer,Mumbai,West,2024-11-02
+C118,Meena Menon,Corporate,Mumbai,West,2024-05-11
+C119,Arun Reddy,Consumer,Delhi,North,2023-10-18
+C120,Pooja Pillai,Corporate,Chandigarh,North,2023-08-03
+C121,Manoj Gupta,Small Business,Lucknow,North,2022-06-17
+C122,Ganesh Patel,Consumer,Mumbai,West,2023-02-06
+C123,Vijay Reddy,Consumer,Chennai,South,2024-03-13
+C124,Sara Das,Corporate,Coimbatore,South,2025-07-18
+C125,Swathi Gupta,Consumer,Chennai,South,2025-06-18
+C126,Sara Singh,Consumer,Delhi,North,2022-10-01
+C127,Meena Rao,Small Business,Madurai,South,2024-09-18
+C128,Anjali Das,Small Business,Bengaluru,South,2022-05-04
+C129,Vijay Singh,Corporate,Chennai,South,2024-09-12
+C130,Ravi Reddy,Consumer,Lucknow,North,2023-05-15
+C131,Meena Menon,Corporate,Bengaluru,South,2023-10-19
+C132,Asha Iyer,Corporate,Kolkata,East,2024-11-13
+C133,Suresh Menon,Consumer,Jaipur,North,2023-09-13
+C134,Rahul Gupta,Corporate,Madurai,South,2025-03-24
+C135,Ajay Sharma,Consumer,Lucknow,North,2024-02-19
+C136,Ajay Singh,Consumer,Chennai,South,2025-12-29
+C137,Deepa Sharma,Consumer,Bhubaneswar,East,2024-07-20
+C138,Suresh Menon,Consumer,Delhi,North,2023-03-09
+C139,Anjali Sharma,Consumer,Pune,West,2025-02-05
+C140,Rahul Pillai,Corporate,Chennai,South,2023-08-19
+C141,Keerthi Sharma,Small Business,Delhi,North,2024-02-19
+C142,Swathi Pillai,Consumer,Delhi,North,2022-07-19
+C143,Meena Rao,Corporate,Kolkata,East,2022-06-24
+C144,Vikram Singh,Small Business,Jaipur,North,2024-04-19
+C145,Nila Rao,Consumer,Delhi,North,2022-09-30
+C146,Swathi Rao,Consumer,Hyderabad,South,2025-12-27
+C147,Ajay Pillai,Consumer,Madurai,South,2025-06-03
+C148,Divya Reddy,Consumer,Delhi,North,2024-10-20
+C149,Keerthi Singh,Corporate,Delhi,North,2024-12-08
+C150,Ravi Sharma,Consumer,Chennai,South,2024-05-19
+C151,Rahul Singh,Consumer,Pune,West,2022-03-30
+C152,Meena Iyer,Consumer,Kolkata,East,2023-07-27
+C153,Kavin Das,Consumer,Bengaluru,South,2023-12-25
+C154,Asha Das,Small Business,Jaipur,North,2025-08-29
+C155,Sara Patel,Consumer,Chennai,South,2022-11-17
+C156,Manoj Das,Consumer,Mumbai,West,2023-12-27
+C157,Keerthi Rao,Consumer,Hyderabad,South,2023-05-18
+C158,Ajay Rao,Consumer,Mumbai,West,2022-07-16
+C159,Rahul Patel,Consumer,Mumbai,West,2022-05-31
+C160,Arun Singh,Consumer,Pune,West,2023-06-18
+C161,Kavin Pillai,Consumer,Chennai,South,2022-05-01
+C162,Ganesh Sharma,Consumer,Kolkata,East,2022-04-09
+C163,Vijay Sharma,Corporate,Bengaluru,South,2023-05-28
+C164,Keerthi Sharma,Corporate,Chennai,South,2022-10-22
+C165,Sara Singh,Corporate,Jaipur,North,2024-03-21
+C166,Keerthi Patel,Corporate,Madurai,South,2022-01-26
+C167,Ajay Rao,Corporate,Ahmedabad,West,2023-03-17
+C168,Meena Menon,Consumer,Pune,West,2023-10-24
+C169,Keerthi Nair,Consumer,Hyderabad,South,2025-11-07
+C170,Keerthi Gupta,Consumer,Bhubaneswar,East,2024-07-15
+C171,Pooja Rao,Consumer,Hyderabad,South,2025-07-09
+C172,Deepa Reddy,Corporate,Delhi,North,2023-05-17
+C173,Pooja Nair,Consumer,Hyderabad,South,2023-10-19
+C174,Rahul Reddy,Corporate,Kolkata,East,2023-09-06
+C175,Karthik Sharma,Small Business,Bengaluru,South,2025-07-19
+C176,Swathi Sharma,Consumer,Chennai,South,2025-11-01
+C177,Divya Pillai,Small Business,Delhi,North,2025-11-06
+C178,Anjali Patel,Consumer,Patna,East,2025-01-02
+C179,Keerthi Nair,Small Business,Kolkata,East,2024-01-05
+C180,Kavin Menon,Consumer,Mumbai,West,2024-02-29
+C181,Meena Das,Consumer,Kolkata,East,2025-12-02
+C182,Ajay Pillai,Consumer,Kolkata,East,2023-02-20
+C183,Lakshmi Rao,Consumer,Delhi,North,2023-05-22
+C184,Suresh Patel,Consumer,Hyderabad,South,2025-08-02
+C185,Kavin Nair,Small Business,Pune,West,2023-07-19
+C186,Deepa Pillai,Corporate,Mumbai,West,2022-12-10
+C187,Asha Menon,Consumer,Coimbatore,South,2024-03-29
+C188,Ganesh Pillai,Consumer,Chennai,South,2023-04-21
+C189,Nila Sharma,Consumer,Mumbai,West,2025-07-24
+C190,Priya Gupta,Consumer,Hyderabad,South,2025-08-20
+C191,Harini Singh,Small Business,Kolkata,East,2023-03-23
+C192,Divya Sharma,Consumer,Hyderabad,South,2024-02-13
+C193,Sara Singh,Consumer,Chennai,South,2025-12-07
+C194,Asha Menon,Consumer,Ahmedabad,West,2024-12-19
+C195,Anjali Kumar,Consumer,Bengaluru,South,2022-11-11
+C196,Divya Patel,Consumer,Bengaluru,South,2024-05-12
+C197,Keerthi Rao,Corporate,Lucknow,North,2024-06-24
+C198,Nila Reddy,Corporate,Kolkata,East,2024-08-12
+C199,Swathi Patel,Small Business,Bengaluru,South,2022-02-06
+C200,Karthik Patel,Corporate,Hyderabad,South,2023-03-14

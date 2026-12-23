@@ -1,0 +1,22 @@
+Upsynz — Frequently Asked Questions (course help desk)
+
+Q: What courses does Upsynz offer?
+A: Upsynz offers a 12-week programme covering Python, SQL, backend development with FastAPI, data analytics, machine learning and generative AI.
+
+Q: Are classes online or offline?
+A: Classes run both online and at the Chennai centre. Recordings of online classes are available for 30 days.
+
+Q: What are the class timings?
+A: Weekday batches run from 7 pm to 9 pm IST. Weekend batches run on Saturday and Sunday from 10 am to 1 pm IST.
+
+Q: Do I need a powerful laptop?
+A: A laptop with 8 GB RAM is enough for most modules. For running local language models in Module 9, 16 GB RAM is recommended; smaller models work with 8 GB.
+
+Q: Is there a certificate?
+A: Yes. Learners who complete all assignments and the final project receive an Upsynz certificate.
+
+Q: How do I get help outside class?
+A: Post questions in the learner forum. Mentors reply within 24 hours on working days.
+
+Q: What is the refund policy?
+A: A full refund is available within 7 days of the batch start date. After that, fees can be moved to a later batch once.

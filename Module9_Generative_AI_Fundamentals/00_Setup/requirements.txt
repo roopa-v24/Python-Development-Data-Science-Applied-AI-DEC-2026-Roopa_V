@@ -1,0 +1,14 @@
+# Core (all notebooks)
+numpy
+pandas
+matplotlib
+scikit-learn
+requests
+tokenizers
+ollama
+jupyter
+# Optional: Hugging Face model cells (marked LOCAL-HF) and RAM detection
+transformers
+torch
+huggingface_hub
+psutil

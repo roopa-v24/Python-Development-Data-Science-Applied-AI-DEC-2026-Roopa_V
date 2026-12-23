@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+requests
+pypdf
+python-docx
+chromadb
+ollama
+fastapi
+uvicorn
+httpx
+jupyter

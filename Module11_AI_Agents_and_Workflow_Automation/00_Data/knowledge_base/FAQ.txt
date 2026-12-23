@@ -1,0 +1,22 @@
+Upsynz - Frequently Asked Questions
+
+Q: Are classes online or offline?
+A: Both. Live classes are streamed online and also held at the Chennai centre in Anna Nagar. Recordings of online classes are available for 30 days.
+
+Q: What are the class timings?
+A: Weekday batches run from 7 pm to 9 pm IST, Monday to Friday. Weekend batches run on Saturday and Sunday from 10 am to 1 pm IST.
+
+Q: What is the refund policy?
+A: A full refund is available within 7 days of the batch start date. After 7 days, fees cannot be refunded, but you may transfer to a later batch once, free of charge.
+
+Q: Can I pay the fee in instalments?
+A: Yes. The fee can be paid in up to three monthly instalments with no extra charge. The first instalment is due before the batch starts.
+
+Q: How do I get help outside class?
+A: Post questions in the learner forum. Mentors reply within 24 hours on working days. For urgent technical issues, raise a ticket on the learner portal.
+
+Q: Do I need prior programming experience?
+A: No. Week 1 starts from Python basics. Learners without any coding experience are encouraged to complete the free pre-course Python primer before the batch starts.
+
+Q: Which software do I need?
+A: Python 3.11 or later, VS Code, Jupyter, PostgreSQL and Ollama. Installation guides are shared in the week 0 orientation email.
